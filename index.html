@@ -253,7 +253,7 @@
                         <span class="step__num">1</span>
                         <h3 class="step__title">Connect and import</h3>
                         <p class="step__text">
-                            Point Marquee at your Plex server, choose what to import, and pick the libraries. Marquee
+                            Sign in with Plex, choose what to import, and pick the libraries. Marquee
                             pulls the current poster for each item and remembers what it belongs to.
                         </p>
                     </li>
@@ -303,6 +303,7 @@
                     </div>
                     <ul class="cta__list">
                         <li>Runs in Docker with a single compose file</li>
+                        <li>On Unraid? It's in the Community Apps store</li>
                         <li>Your posters live in one folder you control</li>
                         <li>Works behind your existing reverse proxy</li>
                     </ul>
@@ -379,7 +380,7 @@
                         <summary class="faq__q">What is orphan detection?</summary>
                         <div class="faq__a">
                             <p>It finds posters in Marquee that are no longer linked to any media in Plex — usually
-                                because you removed that content.</p>
+                                because you removed that content, or excluded its library in Settings.</p>
                         </div>
                     </details>
 
@@ -397,11 +398,12 @@
                     <details class="faq__item reveal">
                         <summary class="faq__q">Where do "Find Posters" results come from?</summary>
                         <div class="faq__a">
-                            <p>From online poster sources —
-                                <a href="https://www.thetvdb.com/" target="_blank" rel="noopener">TVDB</a>,
+                            <p>From an online poster search that draws on
                                 <a href="https://www.themoviedb.org/" target="_blank" rel="noopener">TMDB</a>,
-                                <a href="https://fanart.tv/" target="_blank" rel="noopener">Fanart.tv</a>, and
-                                <a href="https://www.tvmaze.com/" target="_blank" rel="noopener">TVmaze</a>
+                                <a href="https://www.thetvdb.com/" target="_blank" rel="noopener">TVDB</a>,
+                                <a href="https://fanart.tv/" target="_blank" rel="noopener">fanart.tv</a>, and
+                                <a href="https://www.tvmaze.com/" target="_blank" rel="noopener">TVmaze</a>, and
+                                Marquee groups the results by the service each one came from.
                             </p>
                         </div>
                     </details>
@@ -429,7 +431,13 @@
                             <p>Marquee runs as a Docker container. The
                                 <a href="https://github.com/jeremehancock/Marquee" target="_blank"
                                     rel="noopener">GitHub repository</a> has the compose
-                                file, every configuration option, and instructions for finding your Plex token.
+                                file and the full setup guide. There's no Plex token to find: you sign in with your
+                                Plex account from inside the app, and everything else is set on its Settings screen.
+                            </p>
+                            <p>On Unraid, it's also available in the
+                                <a href="https://ca.unraid.net/apps/marquee-185eiy60zl7wo2" target="_blank"
+                                    rel="noopener">Community Apps store</a>. Search for <strong>Marquee</strong> on
+                                the Apps tab.
                             </p>
                         </div>
                     </details>
