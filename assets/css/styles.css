@@ -642,9 +642,10 @@ p {
 /* ── More from tvtime.dev ───────────────────────────────────── */
 /* The other projects as a row of equal cards. One line of tag text each, so
    the cards stay the same height. */
+/* Four sibling apps: two by two, so none is left alone on a row. */
 .family {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 20px;
 }
 
@@ -687,7 +688,7 @@ p {
     font-size: 15px;
 }
 
-@media (max-width: 1060px) {
+@media (max-width: 700px) {
     .family {
         grid-template-columns: 1fr;
     }
