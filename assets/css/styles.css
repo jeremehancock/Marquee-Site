@@ -221,7 +221,18 @@ p {
 }
 
 .brand__mark {
-    border-radius: 9px;
+    border-radius: 18.75%;
+}
+
+/* The logo squares are the same dark colour as the page (--bg), so on their own
+   they vanish until the header gets its stuck background. Same fix as the CLIX
+   site and Marquee's own header: a 1px light ring plus a soft shadow. The ring
+   follows border-radius, so each logo's radius must equal its own drawn corner
+   (rx 12 of 64 = 18.75%; Cinemetric draws rx 14 = 21.875%) or the ring cuts
+   inside the corners or floats off them. */
+.brand__mark,
+.family__card img {
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, .14), 0 6px 16px rgba(0, 0, 0, .35);
 }
 
 .nav {
@@ -665,7 +676,11 @@ p {
     width: 52px;
     height: 52px;
     flex: none;
-    border-radius: 12px;
+    border-radius: 18.75%;
+}
+
+.family__card img.family__logo--cinemetric {
+    border-radius: 21.875%;
 }
 
 .family__name {
