@@ -1,4 +1,4 @@
-/* Marquee site — small progressive enhancements, no dependencies. */
+/* Marquee site: small progressive enhancements, no dependencies. */
 (function () {
     'use strict';
 
