@@ -1,6 +1,6 @@
 # Marquee-Site
 
-Landing page for [Marquee](https://github.com/jeremehancock/Marquee) — a self-hosted
+Landing page for [Marquee](https://github.com/jeremehancock/Marquee), a self-hosted
 web app for managing your Plex media posters.
   
 ## ❤️ Support this project

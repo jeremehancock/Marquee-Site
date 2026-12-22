@@ -173,7 +173,7 @@ p {
     flex: none;
 }
 
-/* Line-art icons in buttons — drawn, not filled. */
+/* Line-art icons in buttons: drawn, not filled. */
 .btn .icon--stroke {
     fill: none;
     stroke: currentColor;

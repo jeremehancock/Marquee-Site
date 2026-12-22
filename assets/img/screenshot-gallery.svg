@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800"
     role="img" aria-label="Placeholder screenshot of the Marquee gallery">
     <!--
-      PLACEHOLDER — replace with a real screenshot of the Marquee gallery.
+      PLACEHOLDER: replace with a real screenshot of the Marquee gallery.
       Swap the <img src> in index.html to the new file (e.g. screenshot-gallery.png).
     -->
     <defs>
@@ -92,5 +92,5 @@
     <rect x="0" y="700" width="1200" height="100" fill="#1c1e24" opacity=".55" />
 
     <text x="600" y="765" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15"
-        fill="#9aa0aa" opacity=".65">Screenshot placeholder — gallery</text>
+        fill="#9aa0aa" opacity=".65">Screenshot placeholder: gallery</text>
 </svg>
